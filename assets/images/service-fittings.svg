@@ -1,0 +1,12 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="g3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#ef4444"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#g3)"/>
+  <path d="M0 650 Q250 500 500 650 T1200 650 V800 H0Z" fill="#ffffff33"/>
+  <text x="70" y="140" fill="#fff" font-size="64" font-family="Segoe UI, Arial" font-weight="700">Slide 3</text>
+  <text x="70" y="220" fill="#fff2e8" font-size="34" font-family="Segoe UI, Arial">Carousel Motion</text>
+</svg>
