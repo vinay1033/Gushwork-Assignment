@@ -10,6 +10,7 @@
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
+  <!-- Sticky product summary bar shown when the applications section is in view -->
   <div class="top-sticky" id="topSticky" aria-hidden="true">
     <div class="container top-sticky__inner top-sticky__product">
       <img src="assets/images/banner.png" alt="Product thumbnail" class="top-sticky__thumb" />
@@ -20,7 +21,7 @@
       <a href="#contact" class="btn btn--primary" data-quote-trigger>Get Custom Quote</a>
     </div>
   </div>
-
+  <!-- Main navigation/header -->
   <header class="header" id="mainHeader">
     <div class="container nav">
       <a href="#" class="logo logo-image-link" aria-label="Mangalam HDPE Pipes">
@@ -44,6 +45,7 @@
   </header>
 
   <main>
+    <!-- Hero: product gallery + certifications + quick actions -->
     <section class="section hero" id="hero">
       <div class="container">
         <p class="crumbs">Products &nbsp;&gt;&nbsp; Two For One Twister</p>
@@ -100,7 +102,7 @@
         </div>
       </div>
     </section>
-
+    <!-- Technical specification table section -->
     <section class="section section--dark" id="specs">
       <div class="container specs">
         <h2>Technical Specifications at a Glance</h2>
@@ -129,9 +131,8 @@
         <div class="center"><a href="#" class="btn btn--ghost btn--download" data-quote-trigger>Download Full Technical Datasheet</a></div>
       </div>
     </section>
-
-
-     <section class="section" id="benefits">
+    <!-- Benefit cards section -->
+    <section class="section" id="benefits">
       <div class="container">
         <div class="section-head">
           <h2>Built to Last. Engineered to Perform.</h2>
@@ -201,7 +202,7 @@
         <div class="center"><a href="#contact" class="btn btn--primary" data-quote-trigger>Request a Quote</a></div>
       </div>
     </section>
-
+    <!-- FAQ accordion + catalogue request form -->
     <section class="section" id="faq">
       <div class="container">
         <div class="section-head"><h2><span>Frequently</span> Asked Questions</h2></div>
@@ -226,9 +227,8 @@
         </div>
       </div>
     </section>
-
-
-      <section class="section" id="applications">
+    <!-- Applications carousel section -->
+    <section class="section" id="applications">
       <div class="container">
         <div class="section-head split-head">
           <div>
@@ -252,8 +252,7 @@
         </div>
       </div>
     </section>
-
-    
+    <!-- Manufacturing process tabs section -->
     <section class="section" id="process">
       <div class="container">
         <div class="section-head center-head">
@@ -287,7 +286,7 @@
           </div>
         </div>
     </section>
-
+    <!-- Auto-scrolling testimonial cards -->
     <section class="section section--soft" id="testimonials">
       <div class="container">
         <div class="section-head center-head">
@@ -322,7 +321,7 @@
         </div>
       </div>
     </section>
-
+    <!-- Product/service portfolio cards -->
     <section class="section" id="portfolio">
       <div class="container">
         <div class="section-head center-head">
@@ -359,10 +358,7 @@
         </div>
       </div>
     </section>
-
-   
-  
-
+    <!-- Downloadable documentation list -->
     <section class="section" id="resources">
       <div class="container">
         <div class="section-head center-head">
@@ -377,7 +373,7 @@
         </div>
       </div>
     </section>
-
+    <!-- Final CTA and contact form -->
     <section class="section" id="contact">
       <div class="container">
         <div class="cta-box">
@@ -401,7 +397,7 @@
       </div>
     </section>
   </main>
-
+  <!-- Reusable quote/callback modal opened by [data-quote-trigger] buttons -->
   <div class="quote-modal" id="quoteModal" aria-hidden="true">
       <div class="quote-modal__backdrop" data-close-quote-modal></div>
       <div class="quote-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
@@ -433,7 +429,7 @@
       </form>
     </div>
   </div>
-
+  <!-- Footer with brand and quick links -->
   <footer class="footer" id="about">
     <div class="container">
       <div class="footer-strip">
@@ -452,7 +448,7 @@
     </div>
   </footer>
 
-  <script src="js/script.js"></script>
+  <script type="module" src="js/main.js"></script>
 </body>
 </html>
 

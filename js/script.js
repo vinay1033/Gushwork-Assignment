@@ -1,4 +1,5 @@
-﻿const galleryImages = [
+// Hero gallery image sources.
+const galleryImages = [
   "assets/images/banner.png",
   "assets/images/banner.png",
   "assets/images/banner.png",
@@ -7,6 +8,7 @@
   "assets/images/banner.png"
 ];
 
+// Step-wise content for the manufacturing process tabs.
 const processSteps = [
   {
     title: "High-Grade Raw Material Selection",
@@ -86,6 +88,7 @@ const quoteSubmit = document.getElementById("quoteSubmit");
 let galleryIndex = 0;
 let processIndex = 0;
 
+// Build thumbnail buttons below the hero image.
 function renderGalleryThumbs() {
   galleryThumbs.innerHTML = galleryImages
     .map(
@@ -94,6 +97,7 @@ function renderGalleryThumbs() {
     .join("");
 }
 
+// Update the main image and active thumbnail state.
 function setGallery(index) {
   const max = galleryImages.length - 1;
   galleryIndex = index < 0 ? max : index > max ? 0 : index;
@@ -106,6 +110,7 @@ function setGallery(index) {
   zoomLens.classList.remove("is-active");
 }
 
+// Show sticky product bar when applications section enters viewport.
 function handleSticky() {
   if (!applicationsSection) return;
   const rect = applicationsSection.getBoundingClientRect();
@@ -115,6 +120,7 @@ function handleSticky() {
   topSticky.setAttribute("aria-hidden", String(!visible));
 }
 
+// Mouse-follow zoom lens for desktop hero image.
 function handleZoomMove(event) {
   if (window.matchMedia("(max-width: 760px)").matches) return;
 
@@ -139,6 +145,7 @@ function handleZoomMove(event) {
   zoomLens.classList.add("is-active");
 }
 
+// Render the selected process tab content.
 function setProcess(index) {
   const max = processSteps.length - 1;
   processIndex = index < 0 ? max : index > max ? 0 : index;
@@ -155,6 +162,7 @@ function setProcess(index) {
   });
 }
 
+// FAQ accordion behavior (single item open at a time).
 function initFaq() {
   faqList.addEventListener("click", (event) => {
     const button = event.target.closest(".faq-q");
@@ -168,6 +176,7 @@ function initFaq() {
   });
 }
 
+// Reusable previous/next horizontal scroll controls.
 function initHorizontalSlider(track, prevBtn, nextBtn, amount = 320) {
   const getStep = () => {
     if (!track) return amount;
@@ -185,6 +194,7 @@ function initHorizontalSlider(track, prevBtn, nextBtn, amount = 320) {
   });
 }
 
+// Auto-scroll testimonials for continuous movement.
 function initAutoScroll(track, speed = 0.45) {
   if (!track || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
@@ -228,6 +238,7 @@ function initAutoScroll(track, speed = 0.45) {
   requestAnimationFrame(step);
 }
 
+// Shared quote modal open/close/validation handlers.
 function initQuoteModal() {
   if (!quoteModal || !quoteModalForm) return;
 
@@ -281,6 +292,7 @@ function initQuoteModal() {
   updateSubmitState();
 }
 
+// Wire up all page interactions.
 function bindEvents() {
   galleryPrev.addEventListener("click", () => setGallery(galleryIndex - 1));
   galleryNext.addEventListener("click", () => setGallery(galleryIndex + 1));
@@ -312,11 +324,14 @@ function bindEvents() {
   });
 }
 
+// Initial render.
 renderGalleryThumbs();
 setGallery(0);
 setProcess(0);
 initFaq();
 bindEvents();
 handleSticky();
+
+
 
 
